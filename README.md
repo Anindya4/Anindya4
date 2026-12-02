@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Anindya 👋</h1>
 
 <p align="center">
-  <a href="https://github.com/DarkLorD">
+  <a href="https://github.com/Anindya4">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7FD6E8&center=true&vCenter=true&width=650&height=50&lines=Python+Engineer;Backend+%2B+Machine+Learning;GenAI+Applications;From+Notebook+to+Production" alt="Typing animation" />
   </a>
 </p>
